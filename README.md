@@ -236,3 +236,6 @@ exist (`header`, `sidebar`, `content`, `footer`) through `<AdSlot>`; none sits o
 - The JWT Decoder verifies HMAC signatures (HS256/384/512) only; RS256 and ES256 tokens are decoded but not verified.
 - The Regex Tester uses the JavaScript engine; Apex uses Java's. Differences are flagged, not emulated.
 - The XML Formatter checks well-formedness, not schema validity.
+- 
+License
+This project is licensed under the MIT License. See the "LICENSE" (LICENSE) file for details.
